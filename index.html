@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Canvas practice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+    <body>
+        <div class="paint">
+            <div class="buttons">
+                <button id="pencilButton">D</button>
+                <button id="eraserButton">E</button>
+                <button id="undoButton">↺</button>
+                <button id="clearButton">C</button>
+                <button id="triangleButton">△</button>
+            </div>
+            <div class="canvasSettings">
+                 <div class="brushSettings">
+                    <div class="brushSize">
+                        <input type="range" id="brushSize" min="1" max="10" value="5">
+                        <span id="sizeLabel">5</span>
+                    </div>
+                    <div>
+                        <input type="color" id="brushColor">
+                    </div>
+                </div>
+                <canvas class="my-canvas"></canvas>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

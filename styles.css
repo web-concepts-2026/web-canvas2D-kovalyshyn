@@ -1,0 +1,37 @@
+.paint {
+    display: inline-flex;
+    border: 2px solid;
+}
+
+.buttons {
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+}
+
+.buttons button {
+    margin: 10px
+}
+
+.canvasSettings {
+    display: flex;
+    flex-direction: column;
+}
+
+.brushSettings {
+    display: flex;
+}
+
+.brushSettings div {
+    margin: 10px;
+}
+
+.brushSize {
+    border: 2px solid;
+}
+
+
+
+canvas {
+    border: 2px solid;
+}
